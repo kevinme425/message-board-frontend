@@ -30,7 +30,7 @@ export function usePostMessage() {
     const contentBytes = new TextEncoder().encode(content);
 
     tx.moveCall({
-      target: `${PACKAGE_ID}::board::post_message`,
+      target: `${PACKAGE_ID}::message_board::post_message`,
       arguments: [
         tx.object(BOARD_ID),
         tx.pure.vector("u8", Array.from(contentBytes)),

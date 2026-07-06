@@ -18,7 +18,7 @@ export function useMessageEvents() {
     "queryEvents",
     {
       query: {
-        MoveEventType: `${PACKAGE_ID}::board::MessagePostedEvent`,
+        MoveEventType: `${PACKAGE_ID}::message_board::MessagePostedEvent`,
       },
       limit: 50,
       order: "descending",
