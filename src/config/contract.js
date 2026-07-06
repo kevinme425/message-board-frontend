@@ -15,6 +15,6 @@ export const ADMIN_ADDRESS = "0x70cf25956179a788dfaf3cb4b3009063bae04f9d773fafe6
 
 export const NETWORK = "testnet"
 
-export const MODULE_TARGET = `${PACKAGE_ID}::board`
+export const MODULE_TARGET = `${PACKAGE_ID}::message_board`
 
 export const isDeployed = () => PACKAGE_ID !== "" && BOARD_ID !== ""
