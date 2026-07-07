@@ -14,7 +14,7 @@ export function usePauseBoard() {
   const pauseBoard = ({ onSuccess, onError } = {}) => {
     const tx = new Transaction();
     tx.moveCall({
-      target: `${PACKAGE_ID}::board::pause_board`,
+      target: `${PACKAGE_ID}::message_board::pause_board`,
       arguments: [
         tx.object(ADMIN_CAP_ID),
         tx.object(BOARD_ID),
@@ -45,7 +45,7 @@ export function useUnpauseBoard() {
   const unpauseBoard = ({ onSuccess, onError } = {}) => {
     const tx = new Transaction();
     tx.moveCall({
-      target: `${PACKAGE_ID}::board::unpause_board`,
+      target: `${PACKAGE_ID}::message_board::unpause_board`,
       arguments: [
         tx.object(ADMIN_CAP_ID),
         tx.object(BOARD_ID),
